@@ -1,0 +1,42 @@
+{
+    "schemaVersion": 1,
+    "id": "cinchssandycatacombs",
+    "version": "${version}",
+    "name": "Cinch's Sandy Catacombs",
+    "description": "Adds a new large dungeons structures to deserts and makes sand farmable using husks and the new structure.",
+    "authors": [
+        "Cinchtail"
+    ],
+    "contact": {
+        "homepage": "https://www.curseforge.com/minecraft/mc-mods/cinchs-sandy-catacombs",
+        "sources": "https://github.com/cinchtail/Cinchs_Sandy_Catacombs",
+        "issues": "https://github.com/cinchtail/Cinchs_Sandy_Catacombs/issues"
+    },
+    "license": "ARR",
+    "icon": "icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "net.cinchtail.cinchssandycatacombs.CinchsSandyCatacombsFabric"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": ["26.2"],
+        "java": ">=25",
+        "fabric-api": "*",
+        "lithostitched": ">=1.7.13"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.discord": "https://discord.gg/aBBz7E52Jy",
+                "modmenu.curseforge":"https://www.curseforge.com/minecraft/mc-mods/cinchs-sandy-catacombs",
+                "modmenu.modrinth": "https://modrinth.com/mod/cinchs-sandy-catacombs",
+                "modmenu.kofi": "https://ko-fi.com/cinchtail",
+                "modmenu.youtube": "ttps://www.youtube.com/@CinchPlaysMC"
+            },
+            "update_checker": true
+        }
+    }
+}

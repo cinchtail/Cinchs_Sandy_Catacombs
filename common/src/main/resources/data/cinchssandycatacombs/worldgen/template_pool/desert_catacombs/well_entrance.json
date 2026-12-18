@@ -1,0 +1,19 @@
+{
+  "name": "cinchssandycatacombs:desert_catacombs/well_entrance",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "lithostitched:delegating",
+        "delegate": {
+          "location": "cinchssandycatacombs:desert_catacombs/entrances/well_entrance",
+          "processors": "cinchssandycatacombs:desert_catacombs",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        },
+        "override_terrain_adaptation": "none"
+      }
+    }
+  ]
+}
