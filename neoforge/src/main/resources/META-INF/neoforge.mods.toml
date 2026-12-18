@@ -10,15 +10,8 @@ displayURL = "${mod_homepage}"
 issueTrackerURL = "${mod_issues}"
 iconFile = "icon.png"
 bannerFile = "banner.png"
-credits = "${mod_credits}"
 authors = "${mod_author}"
 description = '''${mod_description}'''
-
-[[mixins]]
-config = "${mod_id}.mixins.json"
-
-[[mixins]]
-config = "${mod_id}.neoforge.mixins.json"
 
 [[dependencies.${mod_id}]]
 modId = "neoforge"
@@ -37,6 +30,6 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId = "lithostitched"
 type = "required"
-versionRange = "1.7.13"
+versionRange = "${lithostitched_version}"
 ordering = "NONE"
 side = "BOTH"

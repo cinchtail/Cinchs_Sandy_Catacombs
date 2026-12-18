@@ -51,7 +51,7 @@ processResources {
             'mod_issues'                   : mod_issues,
             'neoforge_version'             : neoforge_version,
             'neoforge_loader_version_range': neoforge_loader_version_range,
-            'lithostitched_version_id'     : lithostitched_version_id,
+            'lithostitched_version'        : lithostitched_version,
             'java_version'                 : java_version
     ]
 

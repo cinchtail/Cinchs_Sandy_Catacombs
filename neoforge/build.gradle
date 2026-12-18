@@ -13,7 +13,7 @@ neoForge {
     runs {
         configureEach {
             systemProperty('neoforge.enabledGameTestNamespaces', mod_id)
-            ideName = "NeoForge ${it.name.capitalize()} (${project.path})" // Unify the run config names with fabric
+            ideName = "NeoForge ${it.name.capitalize()} (${project.path})"
         }
         client {
             client()
@@ -39,7 +39,7 @@ neoForge {
     }
 }
 
-/*configurations {
+configurations {
     common
     shadowCommon
 
@@ -48,10 +48,36 @@ neoForge {
     developmentForge.extendsFrom common
 }
 
+repositories {
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+    }
+}
+
 dependencies {
-    common(project(path: ":common")) {transitive = false}
-    shadowCommon(project(path: ":common")) {transitive = false}
-}*/
+    implementation("maven.modrinth:XaDC71GB:6MLzMiOP")
+
+    common(project(path: ":common")) {
+        transitive = false
+        attributes {
+            attribute(
+                    Attribute.of('io.github.mcgradleconventions.loader', String),
+                    'common'
+            )
+        }
+    }
+
+    shadowCommon(project(path: ":common")) {
+        transitive = false
+        attributes {
+            attribute(
+                    Attribute.of('io.github.mcgradleconventions.loader', String),
+                    'common'
+            )
+        }
+    }
+}
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
 
