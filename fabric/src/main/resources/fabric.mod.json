@@ -25,7 +25,7 @@
         "minecraft": ["26.2"],
         "java": ">=25",
         "fabric-api": "*",
-        "lithostitched": ">=1.8.0"
+        "lithostitched": ">=1.7.13"
     },
     "custom": {
         "modmenu": {

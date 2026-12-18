@@ -37,7 +37,7 @@ public final class ModConfigs {
     }
 
     public static void load(Path configDirectory) {
-        configPath = configDirectory.resolve("cinchsmissingblocks.json");
+        configPath = configDirectory.resolve("cinchssandycatacombs.json");
         try {
             JsonObject json;
             if (!Files.exists(configPath)) {
@@ -53,8 +53,8 @@ public final class ModConfigs {
             enableHuskSandDrops = getOrDefault(json, "enableHuskSandDrops", true);
             enableParchedSandDrops = getOrDefault(json, "enableParchedSandDrops", true);
             enableCamelHuskSandDrops = getOrDefault(json, "enableCamelHuskSandDrops", true);
-            enableCamelHuskSandDrops = getOrDefault(json, "enableStraySnowBallDrops", false);
-            enableCamelHuskSandDrops = getOrDefault(json, "enableBoggedMossBlockDrops", false);
+            enableStraySnowBallDrops = getOrDefault(json, "enableStraySnowBallDrops", false);
+            enableBoggedMossBlockDrops = getOrDefault(json, "enableBoggedMossBlockDrops", false);
 
             boolean updated = false;
 
