@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "location": "cinchssandycatacombs:desert_catacombs/large_rooms/large_room_lush_rare",
-        "processors": "cinchssandycatacombs:desert_catacombs",
+        "processors": "cinchssandycatacombs:desert_catacombs_lush",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
