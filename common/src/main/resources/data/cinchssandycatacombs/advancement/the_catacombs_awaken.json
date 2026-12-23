@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "the_catacombs_awaken": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "cinchssandycatacombs:desert_catacombs"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": "Enter the Desert Catacombs!",
+    "icon": {
+      "id": "minecraft:chiseled_sandstone"
+    },
+    "title": "The Catacombs Awaken"
+  },
+  "requirements": [
+    [
+      "the_catacombs_awaken"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
