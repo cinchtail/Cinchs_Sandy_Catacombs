@@ -5,7 +5,7 @@
     {
       "weight": 4,
       "element": {
-        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/small_room_decoration_1",
+        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/small_room_decoration_1",
         "processors": "cinchssandycatacombs:desert_catacombs",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
@@ -16,7 +16,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/small_room_decoration_2",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/small_room_decoration_2",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
@@ -29,7 +29,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/small_room_decoration_3",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/small_room_decoration_3",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
@@ -42,7 +42,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/small_room_decoration_4",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/small_room_decoration_4",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
@@ -55,7 +55,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/small_room_decoration_5",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/small_room_decoration_5",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
@@ -68,7 +68,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/small_room_decoration_6",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/small_room_decoration_6",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
