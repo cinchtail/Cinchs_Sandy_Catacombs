@@ -27,6 +27,19 @@
         },
         "override_terrain_adaptation": "encapsulate"
       }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "lithostitched:delegating",
+        "delegate": {
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/center_room_3",
+          "processors": "cinchssandycatacombs:desert_catacombs",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        },
+        "override_terrain_adaptation": "encapsulate"
+      }
     }
   ]
 }
