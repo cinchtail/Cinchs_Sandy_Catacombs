@@ -1,5 +1,5 @@
 {
-  "name": "cinchssandycatacombs:desert_catacombs/upper_level_room_center",
+  "name": "cinchssandycatacombs:desert_catacombs/upper_level_center_room",
   "fallback": "minecraft:empty",
   "elements": [
     {
@@ -7,7 +7,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_center_1",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/center_room_1",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
@@ -20,7 +20,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_center_2",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/center_room_2",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"
@@ -33,7 +33,7 @@
       "element": {
         "element_type": "lithostitched:delegating",
         "delegate": {
-          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_center_3",
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/center_room_3",
           "processors": "cinchssandycatacombs:desert_catacombs",
           "projection": "rigid",
           "element_type": "minecraft:single_pool_element"

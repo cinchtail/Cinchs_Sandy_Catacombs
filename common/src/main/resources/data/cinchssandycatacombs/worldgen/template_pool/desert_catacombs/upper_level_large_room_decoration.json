@@ -1,29 +1,29 @@
 {
-  "name": "cinchssandycatacombs:desert_catacombs/upper_level_room_start",
+  "name": "cinchssandycatacombs:desert_catacombs/upper_level_large_room_decoration",
   "fallback": "minecraft:empty",
   "elements": [
     {
-      "weight": 4,
+      "weight": 3,
       "element": {
-        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_start_1",
+        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/large_room_decoration_1",
         "processors": "cinchssandycatacombs:desert_catacombs",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
     },
     {
-      "weight": 4,
+      "weight": 3,
       "element": {
-        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_start_2",
+        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/large_room_decoration_2",
         "processors": "cinchssandycatacombs:desert_catacombs",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
     },
     {
-      "weight": 4,
+      "weight": 3,
       "element": {
-        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_start_3",
+        "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/large_room_decoration_3",
         "processors": "cinchssandycatacombs:desert_catacombs",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"

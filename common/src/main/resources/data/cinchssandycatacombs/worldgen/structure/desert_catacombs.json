@@ -3,8 +3,8 @@
   "delegate": {
     "type": "minecraft:jigsaw",
     "start_pool": "cinchssandycatacombs:desert_catacombs/start_pool",
-    "size": 14,
-    "max_distance_from_center": 90,
+    "size": 20,
+    "max_distance_from_center": 100,
     "biomes": "#cinchssandycatacombs:has_structure/desert_catacombs",
     "step": "underground_structures",
     "liquid_settings": "ignore_waterlogging",
