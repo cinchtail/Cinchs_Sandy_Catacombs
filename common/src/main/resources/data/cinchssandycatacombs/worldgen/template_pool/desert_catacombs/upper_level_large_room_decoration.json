@@ -28,6 +28,19 @@
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
       }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "lithostitched:delegating",
+        "delegate": {
+          "location": "cinchssandycatacombs:desert_catacombs/upper_level/rooms/room_decoration/large_room_decoration_4",
+          "processors": "cinchssandycatacombs:desert_catacombs",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        },
+        "max_count": 1
+      }
     }
   ]
 }

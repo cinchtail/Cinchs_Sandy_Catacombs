@@ -46,6 +46,11 @@
         },
         {
           "type": "minecraft:item",
+          "name": "minecraft:copper_horse_armor",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_horse_armor",
           "weight": 15
         },
@@ -269,6 +274,21 @@
           ],
           "name": "minecraft:sand",
           "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 15.0,
+                "min": 20.0
+              },
+              "treasure": true
+            }
+          ],
+          "name": "minecraft:bow"
         }
       ],
       "rolls": 3.0
