@@ -6,6 +6,10 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "minecraft:golden_apple"
+        },
+        {
+          "type": "minecraft:item",
           "modifier": {
             "type": "minecraft:set_count",
             "count": {
@@ -55,6 +59,19 @@
               "function": "minecraft:set_count"
             },
           "name": "minecraft:carrot"
+        },
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "max": 3.0,
+              "min": 2.0
+            },
+            "function": "minecraft:set_count"
+          },
+          "name": "minecraft:golden_carrot"
         },
         {
           "type": "minecraft:item",
